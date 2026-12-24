@@ -1,5 +1,7 @@
 # click-classifier
 
+![GitHub License](https://img.shields.io/github/license/kreier/click-classifier)
+
 With this example in neuronal networks you can
 
 - create your own training data
